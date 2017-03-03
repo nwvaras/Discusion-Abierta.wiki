@@ -174,5 +174,6 @@ organizador: "Frente Amplio"
 * **Error Response:**
 
   * **Code:** 400  <br />
-    **Content:** `{'status': 'error', 'mensajes': errores }`
+    **Content:** `{'status': 'success', 'mensajes': [
+                'El acta ha sido ingresada exitosamente. \n Su numero es: %s \n Recuerde guardarlo para posterior uso' % uu]}`
 
