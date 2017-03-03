@@ -110,3 +110,69 @@ organizador: "Frente Amplio"
 
   * **Code:** 400  <br />
     **Content:** `{'status': 'error', 'mensajes': errores }`
+
+**Validar el acta**
+----
+  Valida el acta tal que cumpla las condiciones expuestas en los documentos de metodologia
+
+* **URL**
+
+  /subir/validar
+
+* **Method:**
+
+  `POST`
+  
+*  **URL Params**
+
+   **Required:**
+ 
+   None
+
+* **Data Params**
+
+  Json de acta
+
+* **Success Response:**
+
+  * **Code:** 200 <br />
+    **Content:** `{'status': 'success', 'mensajes': ['El acta ha sido validada exitosamente.']}`
+
+* **Error Response:**
+
+  * **Code:** 400  <br />
+    **Content:** `{'status': 'error', 'mensajes': errores }`
+
+
+**Subir el acta**
+----
+  Revisa si el acta y los usuarios estan en orden, para despues subir al
+
+* **URL**
+
+  /subir/confirmar
+
+* **Method:**
+
+  `POST`
+  
+*  **URL Params**
+
+   **Required:**
+ 
+   None
+
+* **Data Params**
+
+  Json de acta
+
+* **Success Response:**
+
+  * **Code:** 200 <br />
+    **Content:** `{'status': 'success', 'mensajes': ['El acta ha sido validada exitosamente.']}`
+
+* **Error Response:**
+
+  * **Code:** 400  <br />
+    **Content:** `{'status': 'error', 'mensajes': errores }`
+
