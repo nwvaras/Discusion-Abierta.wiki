@@ -1,10 +1,10 @@
-**Show User**
+**Obtener acta base**
 ----
-  Returns json data about a single user.
+  Obtiene la estructura del acta
 
 * **URL**
 
-  /users/:id
+  /actas/base/:id
 
 * **Method:**
 
@@ -23,7 +23,52 @@
 * **Success Response:**
 
   * **Code:** 200 <br />
-    **Content:** `{ id : 12, name : "Michael Bloom" }`
+    **Content:** `{
+origenes: [
+{
+pk: 47,
+nombre: "Santiago Centro"
+}
+],
+participante_organizador: { },
+memoria: "",
+participantes: [
+{ },
+{ },
+{ },
+{ },
+{ },
+{ },
+{ }
+],
+min_participantes: 7,
+lugares: [
+{
+pk: 23,
+nombre: "Ñuñoa"
+},
+{
+pk: 24,
+nombre: "Santiago"
+}
+],
+updated_at: "2017-03-03T21:32:18Z",
+temas: [ ],
+tipos: [
+{
+pk: 19,
+nombre: "Transversal"
+},
+{
+pk: 20,
+nombre: "Tematico"
+}
+],
+max_participantes: 40,
+pk: 22,
+ocupaciones: [ ],
+organizador: "Frente Amplio"
+}`
  
 * **Error Response:**
 
@@ -33,17 +78,4 @@
   OR
 
   * **Code:** 401 UNAUTHORIZED <br />
-    **Content:** `{ error : "You are unauthorized to make this request." }`
-
-* **Sample Call:**
-
-  ```javascript
-    $.ajax({
-      url: "/users/1",
-      dataType: "json",
-      type : "GET",
-      success : function(r) {
-        console.log(r);
-      }
-    });
-  ```
+    **Content:** `{ error : "Error." }`
