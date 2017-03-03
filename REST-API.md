@@ -108,5 +108,5 @@ organizador: "Frente Amplio"
  
 * **Error Response:**
 
-  * **Code:** 401 UNAUTHORIZED <br />
-    **Content:** `{ error : "Error." }`
+  * **Code:** 400  <br />
+    **Content:** `{'status': 'error', 'mensajes': errores }`
