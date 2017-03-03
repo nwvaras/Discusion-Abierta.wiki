@@ -23,14 +23,7 @@
 * **Success Response:**
 
   * **Code:** 200 <br />
-    **Content:** `{
-origenes: [
-{
-pk: 47,
-nombre: "Santiago Centro"
-}
-],
-participante_organizador: { },
+    **Content:** `{participante_organizador: { },
 memoria: "",
 participantes: [
 { },
