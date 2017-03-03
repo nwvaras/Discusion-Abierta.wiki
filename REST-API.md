@@ -53,7 +53,50 @@ nombre: "Santiago"
 }
 ],
 updated_at: "2017-03-03T21:32:18Z",
-temas: [ ],
+temas: [
+{
+items: [
+{
+pk: 44,
+propuesta: "",
+pregunta_propuesta: "",
+pregunta: "¿Cuáles son nuestras aspiraciones y expectativas comunes respecto del Frente Amplio y su programa?",
+respuesta: ""
+},
+{
+pk: 45,
+propuesta: "",
+pregunta_propuesta: "",
+pregunta: "¿Cuáles son los problemas comunes que afectan a nuestro territorio (barrio, villa, población, comuna o ciudad?",
+respuesta: ""
+},
+{
+pk: 46,
+propuesta: "",
+pregunta_propuesta: "",
+pregunta: "¿Cómo creemos que estos problemas podrían resolverse?",
+respuesta: ""
+}
+],
+pk: 38,
+contextualizacion: "",
+titulo: "INSTRUMENTO 1: PRIMER ENCUENTRO TERRITORIAL"
+},
+{
+items: [
+{
+pk: 47,
+propuesta: "",
+pregunta_propuesta: "",
+pregunta: "¿Cuáles creemos que son las 3 áreas más importantes o problemáticas a nivel nacional que debieran ser prioridad del Frente Amplio?",
+respuesta: ""
+}
+],
+pk: 39,
+contextualizacion: "",
+titulo: "INSTRUMENTO 2: SEGUNDO ENCUENTRO TERRITORIAL"
+}
+],
 tipos: [
 {
 pk: 19,
